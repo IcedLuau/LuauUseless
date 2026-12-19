@@ -24,7 +24,7 @@ end
 	Does nothing... asynchronously
 ]]
 function Nothing.doNowtAsync()
-	if not spawn then error("your platform is ASS because spawn is almost everywhere !")
+	if not spawn then error("your platform is ASS because spawn is almost everywhere !") end
 	spawn(function()
 			Nothing.remainIdle()
 	end)
