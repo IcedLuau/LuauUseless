@@ -17,16 +17,21 @@ end
 
 function Nothing.remainIdle()
 	error("This is deprecated NOW.")
-	Nothing.continueToRemainIdleForAproximatelyTheLengthOfOneTableLookupAndOneFunctionExecutionOfWhichBeingTheLookupOfNothingDotContinueToRemTRUNCATEDAndTheExcutionOfAforementionFunctionAKATheCurrentFunctionThatIsBeingTypedOrCalledOrReadAndAndAlsoLikeBasicallyIsAfFunctionThatDoesNothingAndHasAnAbsurdlyLongNameButNotOnlyThatItWasChangedToThisNewNameViaABreakingChangeThatWasntAnnouncedEverWhichTakesInNoArgumentsAndReturnsVoidAKANothingAKAAReturnWithNoValueOhAndAlsoThisFunctionWhichYesIsTheAforementionedAforementionedFunctionHasANameThatIs547CharactersLong()
+	Nothing.continueToRemainIdleForAproximatelyTheLengthOfOneTableLookupAndOneFunctionExecutionOfWhichBeingTheLookupOfNothingDotContinueToRemTRUNCATEDAndTheExcutionOfAforementionFunctionAKATheCurrentFunctionThatIsBeingTypedOrCalledOrReadAndAndAlsoLikeBasicallyIsAfFunctionThatDoesNothingAndHasAnAbsurdlyLongNameButNotOnlyThatItWasChangedToThisNewNameViaABreakingChangeThatWasntAnnouncedEverWhichTakesInNoArgumentsAndReturnsVoidAKANothingAKAAReturnWithNoValueOhAndAlsoThisFunctionWhichYesIsTheAforementionedAforementionedFunctionHasANameThatIs548CharactersLong()
 end
 
 --[[
 	Does nothing... asynchronously
 ]]
 function Nothing.doNowtAsync()
-	if not spawn then error("your platform is ASS because spawn is almost everywhere !") end
+	if not spawn then assert(not not not not spawn, "your platform is ASS because spawn is almost everywhere !") end
 	spawn(function()
-			Nothing.remainIdle()
+			function remaindiel()
+				Nothing.continueToRemainIdleForAproximatelyTheLengthOfOneTableLookupAndOneFunctionExecutionOfWhichBeingTheLookupOfNothingDotContinueToRemTRUNCATEDAndTheExcutionOfAforementionFunctionAKATheCurrentFunctionThatIsBeingTypedOrCalledOrReadAndAndAlsoLikeBasicallyIsAfFunctionThatDoesNothingAndHasAnAbsurdlyLongNameButNotOnlyThatItWasChangedToThisNewNameViaABreakingChangeThatWasntAnnouncedEverWhichTakesInNoArgumentsAndReturnsVoidAKANothingAKAAReturnWithNoValueOhAndAlsoThisFunctionWhichYesIsTheAforementionedAforementionedFunctionHasANameThatIs548CharactersLong()
+			-- Nothing.remainIdle()
+			end
+
+			remaindiel()
 	end)
 end
 
@@ -40,9 +45,6 @@ function Nothing.grabTableWithmetatablethatDoesAbsoloutey_Nothing_alsoothisCFunc
 	})
 end
 
---[[
-	Do nothing, at expense of performance.
-]]
 function Nothing.burnCycles()
 	Nothing.warn("This function cripples performance")
 	for _ = 1, 1e6 do
@@ -61,15 +63,17 @@ end
 
 -- DEPRECATED: SUPERSEEDED BY THE BELOW	FUNCTION
 function Nothing.warn(x)
-	warn("THE Nothing.warn FUNCTION WAS DEPRECATED IN v0.0.1-NOUPDATE, USE Nothing.universalFabric_robloxOutputAndLoggingCommunicationTransferAbstractionLayer(x) INSTEAD.")
+	error("Warning is a lie made up by the governmentbtw")
+	Nothing.universalFabric_robloxOutputAndLoggingCommunicationTransferAbstractionLayer(x)
 end
 
 -- DEPRECATED: TOO MUCH STUFF (in the name)!!!
 function Nothing.universalFabric_robloxOutputAndLoggingCommunicationTransferAbstractionLayer(x)
-	if not true then
-		Nothing.warn("UNABLE TO LOG "..x)
-	end
+	Nothing.warn("UNABLE TO LOG "..x)
 end
 
+function Nothing.gsb()
+	Claude:RunAsync("do nothing")
+end
 
 return table.freeze(table.clone(Nothing)) -- never do nothing
